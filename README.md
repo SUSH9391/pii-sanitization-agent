@@ -1,5 +1,11 @@
 # Local-First PII Guard
 
+## Demo Video
+
+<video src="video/out.mp4" controls width="100%"></video>
+
+> **Watch:** [Swagger Docs Tutorial Video (`video/out.mp4`)](video/out.mp4) · **Preview:** [Dashboard Image (`portfolio-dashboard.jpg`)](portfolio-dashboard.jpg)
+
 A local-first PII detection and redaction gateway built with **FastAPI**, **Microsoft Presidio**, and **spaCy**.
 
 **Core guarantee:** Raw user text never leaves the application before local PII detection and redaction. If PII detection fails for any reason, the middleware **fails closed** (blocks the LLM request with HTTP `503`) rather than forwarding unprocessed text.
