@@ -4,4 +4,13 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "fastapi>=0.165.2",
+    "httpx>=0.29.0",
+    "presidio-analyzer>=2.2.366",
+    "pytest>=9.2.0",
+    "python-dotenv>=1.0.0",
+    "requests>=2.31.0",
+    "spacy>=3.8.18",
+    "uvicorn>=0.55.0",
+]

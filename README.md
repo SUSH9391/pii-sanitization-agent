@@ -1,83 +1,89 @@
-# PII Sanitization Agent
+# Local-First PII Guard
 
-Removes sensitive data from text **before** it reaches an LLM or external API.
-Built for autonomous agent pipelines where human review is not possible.
+A local-first PII detection and redaction gateway built with **FastAPI**, **Microsoft Presidio**, and **spaCy**.
 
-The agent calls the [TrustBoost](https://api.trustboost.dev) API, which detects
-and redacts PII (emails, phones, national IDs, bank accounts, API keys) and
-returns a structured, auditable result. This is a thin client: the detection
-models, multilingual support, and on-chain proof of sanitization live behind the
-API, so no PII-handling code or weights live in this repo.
+**Core guarantee:** Raw user text never leaves the application before local PII detection and redaction. If PII detection fails for any reason, the middleware **fails closed** (blocks the LLM request with HTTP `503`) rather than forwarding unprocessed text.
 
-## Why it matters
+## Architecture
 
-PII leaking through autonomous pipelines is a real gap — an agent that forwards
-user text to an LLM can accidentally expose emails, phones, tax IDs, or secrets.
-This agent is the guardrail: sanitize first, then send.
+```text
+Client
+  |
+  v
+FastAPI (/redact, /chat)
+  |
+  v
+PII Detection (Presidio + spaCy en_core_web_sm + Street Address Recognizer)
+  |
+  v
+Redaction Engine ([EMAIL_1], [PERSON_1], [PHONE_1], [ADDRESS_1], [CREDIT_CARD_1], ...)
+  |
+  v
+Sanitized Prompt
+  |
+  v
+External LLM API (Groq / OpenAI-compatible)
+  |
+  v
+Optional Local Placeholder Restoration -> Response
+```
 
-- Semantic PII detection (well above regex-only accuracy)
-- Multilingual: EN, ES-LATAM, PT-BR, DE, JA
-- LATAM identifiers: RFC, CPF, CUIT, RUT
-- Fail-closed: on any API/transport error it returns `[REDACTED]`, never raw PII
-- Audit trail: no raw PII is stored by the agent; optional on-chain proof available
+## Project Structure
 
-## Quick start
+- `app/detector.py` — `PIIDetector` using Presidio `AnalyzerEngine` + `en_core_web_sm` + custom street/P.O. Box recognizer, with overlap resolution and `PIIDetectionError` for fail-closed handling.
+- `app/redactor.py` — `RedactionEngine` replacing detected spans with deterministic placeholders (`[EMAIL_1]`, `[PHONE_1]`, etc.) and supporting local `restore()`.
+- `app/llm.py` — `OpenAICompatibleLLMClient` (Groq default) and `PIIGuardMiddleware` enforcing sanitize-before-send and fail-closed behavior.
+- `app/main.py` & `app/models.py` — FastAPI application exposing `GET /health`, `POST /redact`, and `POST /chat`.
+- `tests/` — Pytest suite verifying detection, redaction, restoration, `/redact` isolation, `/chat` outbound payload sanitization, and fail-closed blocking.
+- `eval/` — Labelled test dataset (`eval/dataset.json`) and precision/recall/F1 evaluator (`eval/evaluate.py`).
+
+## Quickstart (Local)
 
 ```bash
-pip install -r requirements.txt
-python agent.py --text "Call me at 555-123-4567, email a@b.com, RFC PEMJ880126MNEZSN01"
+uv sync
+uv run python -m spacy download en_core_web_sm
+uv run uvicorn app.main:app --reload
 ```
 
-With no API key it uses the **free trial** (50 sanitizations, `tx_hash=TRIAL`).
-For higher volume, pay once via x402 and pass the Solana tx hash:
+### Milestone 1: Redact Without Calling an LLM
 
 ```bash
-export TRUSTBOOST_WALLET="<your-agent-wallet>"
-python agent.py --text "..." --tx-hash "<solana_tx_hash>"
+curl -X POST http://127.0.0.1:8000/redact \
+  -H "Content-Type: application/json" \
+  -d '{"text": "Contact Alice Johnson at alice@example.com or (415) 555-0192."}'
 ```
 
-Sanitize a file:
+### Chat With Sanitized Prompt (+ Optional Restoration)
+
+Set `GROQ_API_KEY` (or `LLM_API_KEY` + `LLM_API_BASE` + `LLM_MODEL`) in `.env`, then:
 
 ```bash
-python agent.py --file input.txt --context legal
+curl -X POST http://127.0.0.1:8000/chat \
+  -H "Content-Type: application/json" \
+  -d '{"prompt": "Draft a reply to Alice Johnson at alice@example.com.", "restore_pii": true}'
 ```
 
-Context modes: `general | financial | legal | medical | code`.
+## Testing
 
-## Sample output
-
-```json
-{
-  "status": "success",
-  "data": {
-    "sanitized_content": "Hi, I'm [REDACTED]. My email is [REDACTED] and my phone is [REDACTED]. RFC: [REDACTED]. Account [REDACTED]. API key [REDACTED].",
-    "safety_score": 0.6,
-    "risk_category": "PRIVATE",
-    "entities": [
-      {"type": "email", "category": "PRIVATE"},
-      {"type": "phone", "category": "PRIVATE"},
-      {"type": "national_id", "category": "PRIVATE"}
-    ]
-  }
-}
+```bash
+uv run pytest -v
 ```
 
-(Runtime: ~2–5 s per call depending on network. End-to-end demo under 10 min.)
+## Evaluation & Known Limitations
 
-## Ethical considerations
+Run the labelled evaluation suite:
 
-- Raw input is never stored by this agent. Sanitized output may be retained by the
-  API provider for 90 days for audit; see the TrustBoost privacy docs.
-- Fails closed on API error — it will not emit raw PII if the service is unreachable.
-- Human oversight is recommended for high-risk deployments (healthcare, finance, legal).
-- The included `sk-abc123fakekeynotreal0000000000` in sample text is a **fake** fixture,
-  exactly what the redactor should catch.
+```bash
+uv run python -m eval.evaluate
+```
 
-## Compliance context
+On the 15-sample benchmark (`eval/dataset.json`):
+- **Overall:** Precision `0.952`, Recall `0.800`, F1 `0.870` (`TP=20, FP=1, FN=5`)
+- **Limitations demonstrated:** Presidio + `en_core_web_sm` does not guarantee complete PII protection. For example, city names like `Austin` can be misclassified as `PERSON`, short/local phone numbers like `555-0199` or non-standard lowercase addresses/names can be missed, and placeholder SSNs (`123-45-6789`) are filtered by Presidio's SSN validation rules.
 
-EU AI Act, GDPR, HIPAA, LGPD. Use this agent wherever agent-to-agent or
-agent-to-LLM text carries user data.
+## Docker
 
-## License
-
-MIT (repository root). The TrustBoost API is a separate service; see its terms.
+```bash
+docker build -t local-pii-guard .
+docker run -p 8000:8000 --env-file .env local-pii-guard
+```
