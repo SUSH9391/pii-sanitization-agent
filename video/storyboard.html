@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Storyboard Wireframe — Local-First PII Guard</title>
+    <style>
+      * { box-sizing: border-box; margin: 0; padding: 0; }
+      body {
+        background: #090d16;
+        color: #e2e8f0;
+        font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+        padding: 32px;
+      }
+      header {
+        margin-bottom: 24px;
+        display: flex;
+        justify-content: space-between;
+        align-items: baseline;
+        border-bottom: 1px solid #1e293b;
+        padding-bottom: 16px;
+      }
+      h1 { font-size: 24px; font-weight: 700; color: #f8fafc; }
+      .meta { font-size: 14px; color: #94a3b8; font-family: ui-monospace, monospace; }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      .card {
+        background: #0f172a;
+        border: 1px solid #1e293b;
+        border-radius: 12px;
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .card-head {
+        display: flex;
+        justify-content: space-between;
+        font-size: 13px;
+        font-weight: 600;
+        color: #38bdf8;
+      }
+      .time { color: #94a3b8; font-family: ui-monospace, monospace; }
+      .wireframe {
+        aspect-ratio: 16 / 9;
+        background: #060911;
+        border: 1px dashed #334155;
+        border-radius: 8px;
+        padding: 14px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        font-size: 12px;
+      }
+      .pill-row { display: flex; gap: 6px; flex-wrap: wrap; }
+      .pill {
+        padding: 3px 8px;
+        border-radius: 4px;
+        font-family: ui-monospace, monospace;
+        font-size: 11px;
+      }
+      .raw { background: rgba(239, 68, 68, 0.18); color: #fca5a5; border: 1px solid #ef4444; }
+      .safe { background: rgba(16, 185, 129, 0.18); color: #6ee7b7; border: 1px solid #10b981; }
+      .info { background: rgba(56, 189, 248, 0.15); color: #7dd3fc; border: 1px solid #38bdf8; }
+      .caption { font-size: 12px; color: #94a3b8; line-height: 1.4; }
+    </style>
+  </head>
+  <body>
+    <header>
+      <h1>Storyboard Wireframe — Local-First PII Guard</h1>
+      <div class="meta">1920×1080 · 16:9 · 60s · 6 Scenes</div>
+    </header>
+    <div class="grid">
+      <div class="card">
+        <div class="card-head"><span>1. The Privacy Guarantee</span><span class="time">0–8s</span></div>
+        <div class="wireframe">
+          <div class="pill raw">Rohan Sharma · ABCDE1234F</div>
+          <div style="text-align:center; color:#10b981; font-weight:700;">[ LOCAL PII GUARD SHIELD ]</div>
+          <div class="pill safe">[PERSON_1] · [PAN_1] → LLM</div>
+        </div>
+        <div class="caption">Raw prompt hits local shield before leaving the app.</div>
+      </div>
+      <div class="card">
+        <div class="card-head"><span>2. Architecture Pipeline</span><span class="time">8–18s</span></div>
+        <div class="wireframe">
+          <div class="pill-row">
+            <span class="pill info">Client</span>
+            <span class="pill safe">FastAPI</span>
+            <span class="pill safe">Presidio+spaCy</span>
+          </div>
+          <div class="pill-row">
+            <span class="pill safe">Redactor</span>
+            <span class="pill info">Sanitized</span>
+            <span class="pill info">Groq LLM</span>
+          </div>
+          <div style="color:#64748b;">Dashed Local Trust Boundary around FastAPI → Redactor</div>
+        </div>
+        <div class="caption">6-node pipeline with local trust boundary highlighted.</div>
+      </div>
+      <div class="card">
+        <div class="card-head"><span>3. /redact & Collision Safety</span><span class="time">18–30s</span></div>
+        <div class="wireframe">
+          <div class="pill-row"><span class="pill raw">PAN · Aadhaar · UPI · IFSC</span></div>
+          <div class="pill-row"><span class="pill safe">[PAN_1] [AADHAAR_1] [UPI_1]</span></div>
+          <div style="color:#fbbf24;">Injected [EMAIL_1] → real email gets [EMAIL_2]</div>
+        </div>
+        <div class="caption">Split JSON view + prompt-injection placeholder collision guard.</div>
+      </div>
+      <div class="card">
+        <div class="card-head"><span>4. /chat & Fail-Closed</span><span class="time">30–42s</span></div>
+        <div class="wireframe">
+          <div class="pill safe">restore_pii: true → local restore</div>
+          <div class="pill raw">Detector crash → HTTP 503</div>
+          <div style="color:#fca5a5; font-weight:700;">0 outbound HTTP calls (pytest spy)</div>
+        </div>
+        <div class="caption">Proves LLM is never called when detection or init fails.</div>
+      </div>
+      <div class="card">
+        <div class="card-head"><span>5. Evaluation & Latency</span><span class="time">42–54s</span></div>
+        <div class="wireframe">
+          <div class="pill info">Exact: P 83.3% · R 78.9% · F1 81.1%</div>
+          <div class="pill safe">Relaxed: P 96.3% · R 91.2% · F1 93.7%</div>
+          <div style="color:#94a3b8;">Latency: 21ms p50 (short) · 77ms p50 (long)</div>
+        </div>
+        <div class="caption">30-sample benchmark + honest Presidio limitations.</div>
+      </div>
+      <div class="card">
+        <div class="card-head"><span>6. Run It Yourself</span><span class="time">54–60s</span></div>
+        <div class="wireframe">
+          <div style="font-family:monospace; color:#7dd3fc;">uvicorn app.main:app --reload</div>
+          <div style="font-family:monospace; color:#6ee7b7;">pytest -v (14/14 passed)</div>
+          <div style="font-family:monospace; color:#cbd5e1;">python -m eval.evaluate</div>
+        </div>
+        <div class="caption">Closing command card & project title.</div>
+      </div>
+    </div>
+  </body>
+</html>

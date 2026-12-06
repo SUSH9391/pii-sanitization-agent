@@ -1,0 +1,486 @@
+{
+  "version": 1,
+  "historyId": "9029b100-76ea-4b33-8890-a06cfe3ce3e4",
+  "currentRevision": "8ae47fba-24bb-4f5b-80d4-e181c395e373",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\97\\97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "BRIEF.md": {
+      "hash": "d8cdd677f66877096015da75806ddaeea9acac2b3ebeb041451ececb059f49f9",
+      "content": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\d8\\d8cdd677f66877096015da75806ddaeea9acac2b3ebeb041451ececb059f49f9"
+    },
+    "CLAUDE.md": {
+      "hash": "97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013",
+      "content": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\97\\97553e61c526a0958e8fc333a25b3b87cc81796a820b9dd40a32b1581fc31013"
+    },
+    "STORYBOARD.md": {
+      "hash": "821967c25b844993623261b2ccd773ebfcf6b4041dceddf26c161a13fb8ec231",
+      "content": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\82\\821967c25b844993623261b2ccd773ebfcf6b4041dceddf26c161a13fb8ec231"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "0df3198f471321f937a69c6ff512642e9c078b74abd2772b424a9abdf7241545",
+      "content": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\0d\\0df3198f471321f937a69c6ff512642e9c078b74abd2772b424a9abdf7241545"
+    },
+    "meta.json": {
+      "hash": "8c6f481b2b6044f4405d9d504912567f62c66746f984c9302606be4b788ed0f0",
+      "content": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\8c\\8c6f481b2b6044f4405d9d504912567f62c66746f984c9302606be4b788ed0f0"
+    },
+    "package.json": {
+      "hash": "ff0107a9313d816d3995f3ab714670d12da04e727a3b3a3ba52f7d86434dbebb",
+      "content": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\ff\\ff0107a9313d816d3995f3ab714670d12da04e727a3b3a3ba52f7d86434dbebb"
+    },
+    "storyboard.html": {
+      "hash": "2cebcd8261b3fba9fa0d34feee656fc0992ce1830ea78274f9068d3537a55486",
+      "content": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\2c\\2cebcd8261b3fba9fa0d34feee656fc0992ce1830ea78274f9068d3537a55486"
+    }
+  },
+  "revisions": {
+    "55164a94-7ff1-46c9-a3bf-439079492423": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796566864896,
+      "endedAt": 1796566864902,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\11\\115999e2eaee200986b5f2e430eb27168b5df0601ee90802a061839dec044ed3",
+          "after": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\27\\274bb9299855c8a0ea1f12b0016a36aee63499b62991eba3d752bec31caa08bd"
+        }
+      }
+    },
+    "8ae47fba-24bb-4f5b-80d4-e181c395e373": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796567926352,
+      "endedAt": 1796567926372,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\27\\274bb9299855c8a0ea1f12b0016a36aee63499b62991eba3d752bec31caa08bd",
+          "after": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\0d\\0df3198f471321f937a69c6ff512642e9c078b74abd2772b424a9abdf7241545"
+        },
+        "STORYBOARD.md": {
+          "before": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\1c\\1cebb3f77ae9f6a0128b6a4478d8c378d0e981a0448c438011ba85593a659459",
+          "after": "C:\\Users\\sushm\\.cache\\hyperframes\\history\\9029b100-76ea-4b33-8890-a06cfe3ce3e4\\blobs\\82\\821967c25b844993623261b2ccd773ebfcf6b4041dceddf26c161a13fb8ec231"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "8ae47fba-24bb-4f5b-80d4-e181c395e373",
+      "id": "3ba7ddd9-36e4-477a-9392-f647a2fba19f"
+    },
+    "revisions": {
+      "55164a94-7ff1-46c9-a3bf-439079492423": [
+        {
+          "id": "06c0d9f3-4852-464b-856d-9143735c933c",
+          "scope": "project",
+          "report": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\checks\\06c0d9f3-4852-464b-856d-9143735c933c.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796566886368,
+          "contentHash": "ff55d62ea25cdefb8d8f4c205a98e9cb911e17552b440ce0d55ef74acc172d4c",
+          "revision": "55164a94-7ff1-46c9-a3bf-439079492423",
+          "inputFingerprint": "c57db38a3152b1f7f6ac14c91c84b7b19bab36f876f8fae9cb2098e6f0917399",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "8ae47fba-24bb-4f5b-80d4-e181c395e373": [
+        {
+          "id": "3ba7ddd9-36e4-477a-9392-f647a2fba19f",
+          "scope": "project",
+          "report": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\checks\\3ba7ddd9-36e4-477a-9392-f647a2fba19f.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1796567947312,
+          "contentHash": "de7e515f54d6aa1cc4ba4c6904825932e5b8bbe459c3cec131c9a3b0c59f4b3f",
+          "revision": "8ae47fba-24bb-4f5b-80d4-e181c395e373",
+          "inputFingerprint": "6eddde56d33001d1fc6fa2b3342194e50711ba28bbc1b68f40bf04b055c88aa1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "24b6a69f-47c3-4d74-b75d-ae4fa9f995fb",
+        "scope": "project",
+        "report": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\checks\\24b6a69f-47c3-4d74-b75d-ae4fa9f995fb.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1796566834303,
+        "contentHash": "e9e186ecbdfbf65e0009cc52ecb92c44ef07004746384fef4740ab7b5e925c2e",
+        "revision": null,
+        "inputFingerprint": "f25fac038fb57c5618d6aee6726e225b3e4888e3abe821da93b219d279995668",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "8ae47fba-24bb-4f5b-80d4-e181c395e373",
+      "id": "35c2bd24-7f8e-4aba-affd-c937a0e1993d-5"
+    },
+    "revisions": {
+      "55164a94-7ff1-46c9-a3bf-439079492423": [
+        {
+          "scope": "full",
+          "id": "d00467a7-cdc8-4fc5-a1a1-c4b3f9db8978-0",
+          "image": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\snapshots\\6df50bab-6c76-49a4-8819-636ec26a8255\\frame-00-at-4s.png",
+          "time": 4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796566917245,
+          "contentHash": "c0cf02063ea241d8fcc445ca667b73b4fba2d756628517cc83478a71bfd6a23b",
+          "revision": "55164a94-7ff1-46c9-a3bf-439079492423",
+          "inputFingerprint": "c57db38a3152b1f7f6ac14c91c84b7b19bab36f876f8fae9cb2098e6f0917399",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d00467a7-cdc8-4fc5-a1a1-c4b3f9db8978-1",
+          "image": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\snapshots\\6df50bab-6c76-49a4-8819-636ec26a8255\\frame-01-at-13s.png",
+          "time": 13,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796566917246,
+          "contentHash": "8ad2ccbff5fca62024d4958b625601347750a6e28fe849cb93a9fdbdbc7a980d",
+          "revision": "55164a94-7ff1-46c9-a3bf-439079492423",
+          "inputFingerprint": "c57db38a3152b1f7f6ac14c91c84b7b19bab36f876f8fae9cb2098e6f0917399",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d00467a7-cdc8-4fc5-a1a1-c4b3f9db8978-2",
+          "image": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\snapshots\\6df50bab-6c76-49a4-8819-636ec26a8255\\frame-02-at-24s.png",
+          "time": 24,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796566917246,
+          "contentHash": "e2ce316345bd65fae3b376ec52f701b4297fa494e14bbf344bfdb64ad9c02f00",
+          "revision": "55164a94-7ff1-46c9-a3bf-439079492423",
+          "inputFingerprint": "c57db38a3152b1f7f6ac14c91c84b7b19bab36f876f8fae9cb2098e6f0917399",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d00467a7-cdc8-4fc5-a1a1-c4b3f9db8978-3",
+          "image": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\snapshots\\6df50bab-6c76-49a4-8819-636ec26a8255\\frame-03-at-36s.png",
+          "time": 36,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796566917247,
+          "contentHash": "f41a7e75f45894065564ed71aa53671e2dccadde41f5dc2866e0465151d8d927",
+          "revision": "55164a94-7ff1-46c9-a3bf-439079492423",
+          "inputFingerprint": "c57db38a3152b1f7f6ac14c91c84b7b19bab36f876f8fae9cb2098e6f0917399",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d00467a7-cdc8-4fc5-a1a1-c4b3f9db8978-4",
+          "image": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\snapshots\\6df50bab-6c76-49a4-8819-636ec26a8255\\frame-04-at-48s.png",
+          "time": 48,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796566917247,
+          "contentHash": "18f58e22953290422a2082be6c304a8be7a27c6c9c37f044e18a6db85c989777",
+          "revision": "55164a94-7ff1-46c9-a3bf-439079492423",
+          "inputFingerprint": "c57db38a3152b1f7f6ac14c91c84b7b19bab36f876f8fae9cb2098e6f0917399",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d00467a7-cdc8-4fc5-a1a1-c4b3f9db8978-5",
+          "image": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\snapshots\\6df50bab-6c76-49a4-8819-636ec26a8255\\frame-05-at-57s.png",
+          "time": 57,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796566917249,
+          "contentHash": "66b235b55335f57839b0a694dff998d2c31003a8ce3b0d707d624f99bd39257c",
+          "revision": "55164a94-7ff1-46c9-a3bf-439079492423",
+          "inputFingerprint": "c57db38a3152b1f7f6ac14c91c84b7b19bab36f876f8fae9cb2098e6f0917399",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d00467a7-cdc8-4fc5-a1a1-c4b3f9db8978-6",
+          "image": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\snapshots\\6df50bab-6c76-49a4-8819-636ec26a8255\\frame-06-at-59.75s.png",
+          "time": 59.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796566917250,
+          "contentHash": "32a66a818a28cb5ab84cd04085db18090903c58adbe8f1f76de9f26ae059ca50",
+          "revision": "55164a94-7ff1-46c9-a3bf-439079492423",
+          "inputFingerprint": "c57db38a3152b1f7f6ac14c91c84b7b19bab36f876f8fae9cb2098e6f0917399",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "8ae47fba-24bb-4f5b-80d4-e181c395e373": [
+        {
+          "scope": "full",
+          "id": "35c2bd24-7f8e-4aba-affd-c937a0e1993d-0",
+          "image": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\snapshots\\1a03c88c-44c2-4939-8d66-2d242e5266af\\frame-00-at-4s.png",
+          "time": 4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796567961588,
+          "contentHash": "ef3a15a904da6b14dfa138566cd6859ba1dde93587e5bbfdbca4b32ce834df11",
+          "revision": "8ae47fba-24bb-4f5b-80d4-e181c395e373",
+          "inputFingerprint": "6eddde56d33001d1fc6fa2b3342194e50711ba28bbc1b68f40bf04b055c88aa1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "35c2bd24-7f8e-4aba-affd-c937a0e1993d-1",
+          "image": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\snapshots\\1a03c88c-44c2-4939-8d66-2d242e5266af\\frame-01-at-15s.png",
+          "time": 15,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796567961590,
+          "contentHash": "fde5468a77da782201f57873c1b261d10fd6182295fe664d666984d6c96dbc29",
+          "revision": "8ae47fba-24bb-4f5b-80d4-e181c395e373",
+          "inputFingerprint": "6eddde56d33001d1fc6fa2b3342194e50711ba28bbc1b68f40bf04b055c88aa1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "35c2bd24-7f8e-4aba-affd-c937a0e1993d-2",
+          "image": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\snapshots\\1a03c88c-44c2-4939-8d66-2d242e5266af\\frame-02-at-28s.png",
+          "time": 28,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796567961591,
+          "contentHash": "e309b8239ae6e7b8bb5c72aefabb3ab162652ad389bc613da9b2d826ad050189",
+          "revision": "8ae47fba-24bb-4f5b-80d4-e181c395e373",
+          "inputFingerprint": "6eddde56d33001d1fc6fa2b3342194e50711ba28bbc1b68f40bf04b055c88aa1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "35c2bd24-7f8e-4aba-affd-c937a0e1993d-3",
+          "image": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\snapshots\\1a03c88c-44c2-4939-8d66-2d242e5266af\\frame-03-at-41s.png",
+          "time": 41,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796567961593,
+          "contentHash": "0891e317b702f5b962931eaa090c4502565d77efa55a4f5b5fce8ea570caef81",
+          "revision": "8ae47fba-24bb-4f5b-80d4-e181c395e373",
+          "inputFingerprint": "6eddde56d33001d1fc6fa2b3342194e50711ba28bbc1b68f40bf04b055c88aa1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "35c2bd24-7f8e-4aba-affd-c937a0e1993d-4",
+          "image": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\snapshots\\1a03c88c-44c2-4939-8d66-2d242e5266af\\frame-04-at-54s.png",
+          "time": 54,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796567961596,
+          "contentHash": "1b86db217b5cb999853c85e5063b9fb4d1b719155b79ab5099dc9070a5312d07",
+          "revision": "8ae47fba-24bb-4f5b-80d4-e181c395e373",
+          "inputFingerprint": "6eddde56d33001d1fc6fa2b3342194e50711ba28bbc1b68f40bf04b055c88aa1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "35c2bd24-7f8e-4aba-affd-c937a0e1993d-5",
+          "image": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\.hyperframes\\artifacts\\snapshots\\1a03c88c-44c2-4939-8d66-2d242e5266af\\frame-05-at-59.75s.png",
+          "time": 59.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1796567961598,
+          "contentHash": "76d7196ac536c4b4a8485812001f2b20621fe65612b9f3429bfc89e2b056cd80",
+          "revision": "8ae47fba-24bb-4f5b-80d4-e181c395e373",
+          "inputFingerprint": "6eddde56d33001d1fc6fa2b3342194e50711ba28bbc1b68f40bf04b055c88aa1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  },
+  "renders": {
+    "latest": {
+      "id": "6d2c175b-e225-46d4-b45b-295fd8fc0948",
+      "completedAt": 1796568321366,
+      "output": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\out.mp4",
+      "status": "completed",
+      "revision": "8ae47fba-24bb-4f5b-80d4-e181c395e373"
+    },
+    "retainedRevisions": [
+      "8ae47fba-24bb-4f5b-80d4-e181c395e373",
+      "55164a94-7ff1-46c9-a3bf-439079492423"
+    ]
+  },
+  "pendingArtifactCleanup": []
+}

@@ -1,0 +1,749 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 7,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "timeline_track_too_dense",
+        "severity": "warning",
+        "message": "This HTML file has 6 timed elements. Smaller sub-compositions keep timelines easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move coherent scene groups into separate .html files under compositions/ and mount them from the parent with data-composition-src so the timeline stays easier to inspect, revise, and validate."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s1\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s1",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s1\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s2\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s2",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s2\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s3\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s3",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s3\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s4\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s4",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s4\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s5\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s5",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s5\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      },
+      {
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"s6\"> is a timeline element that contains nested <div>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions.",
+        "selector": "#s6",
+        "dataAttributes": {},
+        "sourceFile": "C:\\Users\\sushm\\Documents\\steal\\pii-sanitization-agent\\video\\index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Move <section id=\"s6\"> and its contents into a sub-composition file and mount it with data-composition-src."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": []
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "duration": 60,
+    "samples": [
+      3.333,
+      10,
+      16.667,
+      23.333,
+      30,
+      36.667,
+      43.333,
+      50,
+      56.667
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 0,
+    "truncated": false,
+    "faceCheck": {
+      "ran": true,
+      "candidates": 0,
+      "faces": 0
+    }
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      3.333,
+      16.667,
+      30,
+      43.333,
+      56.667
+    ],
+    "checked": 55,
+    "passed": 55
+  },
+  "craft": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 3,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "film_silent",
+        "severity": "warning",
+        "message": "This 60 s film has no sound source (no <audio>, no <video> with sound): add a music bed and sounds on the visible actions unless the person asked for silence; see references/sound.md.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      },
+      {
+        "code": "text_below_floor",
+        "severity": "warning",
+        "message": "Type floor is 28 px (2.6% of the 1080 px short side, what a phone can read) and 58 text elements stay under it for 0.5 s or more, the smallest \"USER MESSAGE\" at 18 px: set reading text to at least 28 px, or put data-layout-ignore on text that is texture rather than reading; see references/look.md.",
+        "text": "USER MESSAGE",
+        "selector": "#s1-msg > div:nth-of-type(1)",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 140.59,
+          "y": 622,
+          "width": 118.76,
+          "height": 22
+        },
+        "time": 1.125,
+        "times": [
+          0.25,
+          1.125,
+          1.125,
+          1.125,
+          1.125,
+          2,
+          2.625,
+          8.25,
+          8.5,
+          8.5,
+          8.5,
+          9,
+          9,
+          9.25,
+          9.25,
+          9.5,
+          9.5,
+          9.75,
+          9.75,
+          18.25,
+          19,
+          19,
+          19,
+          19,
+          19.75,
+          19.75,
+          19.75,
+          19.75,
+          20.75,
+          20.75,
+          20.75,
+          20.75,
+          20.75,
+          30.25,
+          30.5,
+          30.5,
+          31.125,
+          31.125,
+          31.125,
+          32.5,
+          32.5,
+          42.25,
+          43,
+          43.125,
+          43.25,
+          43.25,
+          43.25,
+          54.25,
+          54.5,
+          54.5,
+          54.5,
+          54.5,
+          54.5,
+          54.5,
+          54.875,
+          54.875,
+          54.875,
+          54.875
+        ],
+        "fontPx": 18,
+        "floorPx": 28,
+        "seconds": 6.875,
+        "elements": [
+          {
+            "selector": "#s1-msg > div:nth-of-type(1)",
+            "text": "USER MESSAGE",
+            "fontPx": 18,
+            "time": 1.125,
+            "seconds": 6.875
+          },
+          {
+            "selector": "div.badge-row.s2-in > span:nth-of-type(1)",
+            "text": "FastAPI Middleware",
+            "fontPx": 18,
+            "time": 8.5,
+            "seconds": 9.5
+          },
+          {
+            "selector": "div.badge-row.s2-in > span:nth-of-type(2)",
+            "text": "Microsoft Presidio + spaCy",
+            "fontPx": 18,
+            "time": 8.5,
+            "seconds": 9.5
+          },
+          {
+            "selector": "div.badge-row.s2-in > span:nth-of-type(3)",
+            "text": "Custom Masking Engine",
+            "fontPx": 18,
+            "time": 8.5,
+            "seconds": 9.5
+          },
+          {
+            "selector": "#s3-note > span:nth-of-type(1)",
+            "text": "Names",
+            "fontPx": 18,
+            "time": 20.75,
+            "seconds": 9.25
+          },
+          {
+            "selector": "#s3-note > span:nth-of-type(2)",
+            "text": "Phone numbers",
+            "fontPx": 18,
+            "time": 20.75,
+            "seconds": 9.25
+          },
+          {
+            "selector": "#s3-note > span:nth-of-type(3)",
+            "text": "Email & Addresses",
+            "fontPx": 18,
+            "time": 20.75,
+            "seconds": 9.25
+          },
+          {
+            "selector": "#s3-note > span:nth-of-type(4)",
+            "text": "Bank Cards & IBAN",
+            "fontPx": 18,
+            "time": 20.75,
+            "seconds": 9.25
+          },
+          {
+            "selector": "#s3-note > span:nth-of-type(5)",
+            "text": "PAN · Aadhaar · UPI · IFSC",
+            "fontPx": 18,
+            "time": 20.75,
+            "seconds": 9.25
+          },
+          {
+            "selector": "div.badge-row.s4-in > span:nth-of-type(1)",
+            "text": "14 / 14 automated pytest checks passed",
+            "fontPx": 18,
+            "time": 30.5,
+            "seconds": 11.5
+          },
+          {
+            "selector": "div.badge-row.s4-in > span:nth-of-type(2)",
+            "text": "Collision-safe placeholders",
+            "fontPx": 18,
+            "time": 30.5,
+            "seconds": 11.5
+          },
+          {
+            "selector": "div.card.s6-in > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Python",
+            "fontPx": 18,
+            "time": 54.5,
+            "seconds": 5.5
+          },
+          {
+            "selector": "div.card.s6-in > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "FastAPI",
+            "fontPx": 18,
+            "time": 54.5,
+            "seconds": 5.5
+          },
+          {
+            "selector": "div.card.s6-in > div:nth-of-type(2) > span:nth-of-type(3)",
+            "text": "Presidio",
+            "fontPx": 18,
+            "time": 54.5,
+            "seconds": 5.5
+          },
+          {
+            "selector": "div.card.s6-in > div:nth-of-type(2) > span:nth-of-type(4)",
+            "text": "spaCy",
+            "fontPx": 18,
+            "time": 54.5,
+            "seconds": 5.5
+          },
+          {
+            "selector": "div.card.s6-in > div:nth-of-type(2) > span:nth-of-type(5)",
+            "text": "Docker",
+            "fontPx": 18,
+            "time": 54.5,
+            "seconds": 5.5
+          },
+          {
+            "selector": "div.eyebrow.s1-in",
+            "text": "01 · THE PROBLEM",
+            "fontPx": 20,
+            "time": 0.25,
+            "seconds": 7.75
+          },
+          {
+            "selector": "#s1-cloud > div:nth-of-type(2)",
+            "text": "Raw text blocked",
+            "fontPx": 20,
+            "time": 2.625,
+            "seconds": 5.375
+          },
+          {
+            "selector": "div.eyebrow.s2-in",
+            "text": "02 · THE SOLUTION",
+            "fontPx": 20,
+            "time": 8.25,
+            "seconds": 9.75
+          },
+          {
+            "selector": "#s2 > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Contains personal details",
+            "fontPx": 20,
+            "time": 9,
+            "seconds": 9
+          },
+          {
+            "selector": "div.flow-box.safe-box > div:nth-of-type(2)",
+            "text": "Detects & replaces locally",
+            "fontPx": 20,
+            "time": 9.25,
+            "seconds": 8.75
+          },
+          {
+            "selector": "#s2 > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(2)",
+            "text": "Only placeholders leave",
+            "fontPx": 20,
+            "time": 9.5,
+            "seconds": 8.5
+          },
+          {
+            "selector": "#s2 > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(2)",
+            "text": "Never sees raw data",
+            "fontPx": 20,
+            "time": 9.75,
+            "seconds": 8.25
+          },
+          {
+            "selector": "div.eyebrow.s3-in",
+            "text": "03 · SEE IT IN ACTION · POST /redact",
+            "fontPx": 20,
+            "time": 18.25,
+            "seconds": 11.75
+          },
+          {
+            "selector": "#s3-before > div:nth-of-type(1)",
+            "text": "BEFORE PROTECTION (LOCAL INPUT)",
+            "fontPx": 20,
+            "time": 19,
+            "seconds": 11
+          },
+          {
+            "selector": "#s3-after > div:nth-of-type(1)",
+            "text": "AFTER PROTECTION (SENT TO AI)",
+            "fontPx": 20,
+            "time": 19.75,
+            "seconds": 10.25
+          },
+          {
+            "selector": "div.eyebrow.s4-in",
+            "text": "04 · FAIL-CLOSED SAFETY",
+            "fontPx": 20,
+            "time": 30.25,
+            "seconds": 11.75
+          },
+          {
+            "selector": "#s4-fail > div:nth-of-type(1)",
+            "text": "WHEN DETECTION FAILS",
+            "fontPx": 20,
+            "time": 31.125,
+            "seconds": 10.875
+          },
+          {
+            "selector": "#s4-pass > div:nth-of-type(1)",
+            "text": "WHEN DETECTION SUCCEEDS",
+            "fontPx": 20,
+            "time": 32.5,
+            "seconds": 9.5
+          },
+          {
+            "selector": "div.eyebrow.s5-in",
+            "text": "05 · HONEST EVALUATION · 30 TEST SAMPLES",
+            "fontPx": 20,
+            "time": 42.25,
+            "seconds": 11.75
+          },
+          {
+            "selector": "div.eyebrow.s6-in",
+            "text": "06 · THE RESULT",
+            "fontPx": 20,
+            "time": 54.25,
+            "seconds": 5.75
+          },
+          {
+            "selector": "#s5 > div:nth-of-type(2) > div:nth-of-type(1) > p:nth-of-type(1)",
+            "text": "Must match exact word boundaries (Precision 83.3% · Recall 78.9%)",
+            "fontPx": 21,
+            "time": 43,
+            "seconds": 11
+          },
+          {
+            "selector": "#s5 > div:nth-of-type(2) > div:nth-of-type(2) > p:nth-of-type(1)",
+            "text": "Entity caught even when extra title words are included (Recall 91.2%)",
+            "fontPx": 21,
+            "time": 43.125,
+            "seconds": 10.875
+          },
+          {
+            "selector": "#s1-shield > div:nth-of-type(2)",
+            "text": "Local Privacy Shield",
+            "fontPx": 21.73,
+            "time": 2,
+            "seconds": 6
+          },
+          {
+            "selector": "#s5 > div:nth-of-type(3) > div:nth-of-type(2)",
+            "text": "21ms – 77ms p50 overhead",
+            "fontPx": 22,
+            "time": 43.25,
+            "seconds": 10.75
+          },
+          {
+            "selector": "div.card.s6-in > div:nth-of-type(1) > div:nth-of-type(2)",
+            "text": "Open-source middleware for safer AI applications",
+            "fontPx": 22,
+            "time": 54.5,
+            "seconds": 5.5
+          },
+          {
+            "selector": "#s5 > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "Detection is not 100% — lowercase names or short 7-digit numbers can still be missed.",
+            "fontPx": 23,
+            "time": 43.25,
+            "seconds": 10.75
+          },
+          {
+            "selector": "div.card.s5-card > div:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "Honest limitation:",
+            "fontPx": 23,
+            "time": 43.25,
+            "seconds": 10.75
+          },
+          {
+            "selector": "#s1-msg > div:nth-of-type(2) > span:nth-of-type(1)",
+            "text": "Rahul Sharma",
+            "fontPx": 24,
+            "time": 1.125,
+            "seconds": 6.875
+          },
+          {
+            "selector": "#s1-msg > div:nth-of-type(2) > span:nth-of-type(2)",
+            "text": "9876543210",
+            "fontPx": 24,
+            "time": 1.125,
+            "seconds": 6.875
+          },
+          {
+            "selector": "#s1-msg > div:nth-of-type(2) > span:nth-of-type(3)",
+            "text": "ABCDE1234F",
+            "fontPx": 24,
+            "time": 1.125,
+            "seconds": 6.875
+          },
+          {
+            "selector": "#s3-before > p:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "Rahul Sharma",
+            "fontPx": 24,
+            "time": 19,
+            "seconds": 11
+          },
+          {
+            "selector": "#s3-before > p:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "9876543210",
+            "fontPx": 24,
+            "time": 19,
+            "seconds": 11
+          },
+          {
+            "selector": "#s3-before > p:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "ABCDE1234F",
+            "fontPx": 24,
+            "time": 19,
+            "seconds": 11
+          },
+          {
+            "selector": "#s3-after > p:nth-of-type(1) > span:nth-of-type(1)",
+            "text": "[PERSON_1]",
+            "fontPx": 24,
+            "time": 19.75,
+            "seconds": 10.25
+          },
+          {
+            "selector": "#s3-after > p:nth-of-type(1) > span:nth-of-type(2)",
+            "text": "[PHONE_1]",
+            "fontPx": 24,
+            "time": 19.75,
+            "seconds": 10.25
+          },
+          {
+            "selector": "#s3-after > p:nth-of-type(1) > span:nth-of-type(3)",
+            "text": "[PAN_1]",
+            "fontPx": 24,
+            "time": 19.75,
+            "seconds": 10.25
+          },
+          {
+            "selector": "#s4-fail > p:nth-of-type(1)",
+            "text": "External AI service receives . Raw personal text is blocked locally.",
+            "fontPx": 24,
+            "time": 31.125,
+            "seconds": 10.875
+          },
+          {
+            "selector": "#s4-fail > p:nth-of-type(1) > strong:nth-of-type(1)",
+            "text": "0 requests",
+            "fontPx": 24,
+            "time": 31.125,
+            "seconds": 10.875
+          },
+          {
+            "selector": "#s4-pass > p:nth-of-type(1)",
+            "text": "Only placeholders reach the AI, with optional local restoration for the user's reply.",
+            "fontPx": 24,
+            "time": 32.5,
+            "seconds": 9.5
+          },
+          {
+            "selector": "div.flow-row.s6-flow > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "User",
+            "fontPx": 25.72,
+            "time": 54.875,
+            "seconds": 5.125
+          },
+          {
+            "selector": "div.flow-row.s6-flow > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "Local Privacy Check",
+            "fontPx": 25.72,
+            "time": 54.875,
+            "seconds": 5.125
+          },
+          {
+            "selector": "div.flow-row.s6-flow > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "Protected Message",
+            "fontPx": 25.72,
+            "time": 54.875,
+            "seconds": 5.125
+          },
+          {
+            "selector": "div.flow-row.s6-flow > div:nth-of-type(7) > div:nth-of-type(1)",
+            "text": "External AI",
+            "fontPx": 25.72,
+            "time": 54.875,
+            "seconds": 5.125
+          },
+          {
+            "selector": "#s2 > div:nth-of-type(2) > div:nth-of-type(1) > div:nth-of-type(1)",
+            "text": "1. User Prompt",
+            "fontPx": 26,
+            "time": 9,
+            "seconds": 9
+          },
+          {
+            "selector": "#s2 > div:nth-of-type(2) > div:nth-of-type(3) > div:nth-of-type(1)",
+            "text": "2. Local PII Guard",
+            "fontPx": 26,
+            "time": 9.25,
+            "seconds": 8.75
+          },
+          {
+            "selector": "#s2 > div:nth-of-type(2) > div:nth-of-type(5) > div:nth-of-type(1)",
+            "text": "3. Protected Text",
+            "fontPx": 26,
+            "time": 9.5,
+            "seconds": 8.5
+          },
+          {
+            "selector": "#s2 > div:nth-of-type(2) > div:nth-of-type(7) > div:nth-of-type(1)",
+            "text": "4. External AI",
+            "fontPx": 26,
+            "time": 9.75,
+            "seconds": 8.25
+          }
+        ]
+      }
+    ],
+    "enabled": true,
+    "step": 0.125,
+    "samples": 480
+  },
+  "audio": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 1,
+    "findings": [
+      {
+        "code": "audio_none",
+        "severity": "info",
+        "message": "The film has no sound: no clip in it plays audio.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0
+      }
+    ]
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}
