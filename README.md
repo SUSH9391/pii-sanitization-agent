@@ -2,9 +2,9 @@
 
 ## Demo Video
 
-<video src="video/out.mp4" controls width="100%"></video>
+<video src="https://github.com/user-attachments/assets/a659d2f7-a210-4f71-867f-c545dfa4beb6" controls width="100%"></video>
 
-> **Watch:** [Swagger Docs Tutorial Video (`video/out.mp4`)](video/out.mp4) · **Preview:** [Dashboard Image (`portfolio-dashboard.jpg`)](portfolio-dashboard.jpg)
+> **Watch:** [Swagger Docs Tutorial Video](https://github.com/user-attachments/assets/a659d2f7-a210-4f71-867f-c545dfa4beb6) · **Preview:** [Dashboard Image (`portfolio-dashboard.jpg`)](portfolio-dashboard.jpg)
 
 A local-first PII detection and redaction gateway built with **FastAPI**, **Microsoft Presidio**, and **spaCy**.
 
